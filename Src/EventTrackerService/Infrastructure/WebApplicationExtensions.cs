@@ -16,9 +16,10 @@ public static class WebApplicationExtensions
         return app;
     }
 
-    public static WebApplication UseAppPipeline(this WebApplication app)
+    public static WebApplication UsePipeline(this WebApplication app)
     {
         app.UseHttpsRedirection();
+        app.MapControllers();
 
         return app;
     }
